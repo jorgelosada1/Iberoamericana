@@ -23,7 +23,7 @@ hecho con el Manual de Marca (Montserrat, gris `#4A4848`, dorados `#DFC14E` / `#
 4. Autoriza los permisos y copia la **URL de la aplicación web** (termina en `/exec`).
 5. En `app.js`, línea 7, pégala entre las comillas:
    `const SCRIPT_URL = 'https://script.google.com/macros/s/XXXX/exec';`
-6. Sube el cambio a GitHub. Las inscripciones llegan a la pestaña **Inscripciones** (se crea sola con sus encabezados).
+6. Sube el cambio a GitHub. Las inscripciones llegan a la **primera pestaña** del archivo. Si está vacía, el script escribe los encabezados solo.
 
 > Si después cambias `Code.gs`, usa **Implementar → Gestionar implementaciones → Editar → Nueva versión** para que la URL siga siendo la misma.
 

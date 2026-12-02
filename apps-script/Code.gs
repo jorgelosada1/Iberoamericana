@@ -5,7 +5,7 @@
  *        Ejecutar como: Yo · Quién tiene acceso: Cualquier persona
  */
 
-const NOMBRE_HOJA = 'Inscripciones';
+// Se guarda en la PRIMERA pestaña del archivo (la de más a la izquierda).
 
 // [clave que envía el formulario, título de la columna]
 const COLUMNAS = [
@@ -63,8 +63,7 @@ function doGet() {
 }
 
 function obtenerHoja_() {
-  const libro = SpreadsheetApp.getActiveSpreadsheet();
-  const hoja = libro.getSheetByName(NOMBRE_HOJA) || libro.insertSheet(NOMBRE_HOJA);
+  const hoja = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   if (hoja.getLastRow() === 0) {
     hoja.appendRow(COLUMNAS.map(c => c[1]));
     hoja.getRange(1, 1, 1, COLUMNAS.length)
