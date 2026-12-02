@@ -4,7 +4,7 @@
 
 /* 1) PEGA AQUÍ la URL de tu Apps Script (Implementar > Aplicación web).
       Ver LEEME.md para los pasos. */
-const SCRIPT_URL = '';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw1ASLxBemjm_5VI7H3_YjKx-n4Q99xE2uFa0-5EMpFxrHscs9QJEZ_OO5MEXPD_dpKOw/exec';
 
 const BORRADOR = 'ibero-inscripcion-borrador';
 const $ = id => document.getElementById(id);
